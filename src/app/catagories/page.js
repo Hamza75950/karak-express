@@ -4,6 +4,7 @@ import { useProfile } from "@/components/UseProfile";
 import toast from "react-hot-toast";
 import { useEffect, useState } from "react";
 import DeleteButton from "../../components/DeleteButton";
+import Loading from "@/components/Loading";
 
 export default function CatagoriesPage() {
   const [catagoryName, setCatagoryName] = useState("");

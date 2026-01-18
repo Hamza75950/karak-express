@@ -1,19 +1,17 @@
-
 import Hero from "../components/layout/Hero";
 import HomeMenu from "../components/layout/HomeMenu";
 import SectionHeaders from "../components/layout/SectionHeaders";
-
-
+import FoodCarousel from "../components/HomeComponents/FoodCarousel";
+import Footer from "../components/layout/Footer";
 
 export default function Home() {
   return (
     <>
-    
-      
-      <Hero/>
-      <HomeMenu/>
+      <Hero />
+      <FoodCarousel />
+      <HomeMenu />
       <section className=" text-center my-16" id="about">
-        <SectionHeaders subHeader={"Our Story"} mainHeader={"About Us"}/>
+        <SectionHeaders subHeader={"Our Story"} mainHeader={"About Us"} />
 
         {/* <SectionHeaders subHeader={"Our Story"} mainHeader={"About Us"} /> */}
 
@@ -48,8 +46,6 @@ export default function Home() {
           </a>
         </div>
       </section>
-
-      
     </>
   );
 }

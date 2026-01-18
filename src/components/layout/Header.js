@@ -60,7 +60,7 @@ export default function Header() {
               width={50}
               height={50}
               alt={"Karak Express"}
-              className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 lg:w-16 lg:h-16 object-contain absolute"
+              className="w-10 h-10 sm:w-12 sm:h-12 md:w-14 md:h-14 lg:w-16 lg:h-16 object-contain absolute z-50"
             />
           </div>
           {/* <div className="mt-2">Pizzeria</div> */}
@@ -103,7 +103,7 @@ export default function Header() {
       <div className="md:flex items-center justify-between hidden ">
         <nav className="flex items-center  gap-8 text-white font-semibold">
           <Link
-            className="flex gap-2  text-white font-semibold text-2xl absolute top-4"
+            className="flex gap-2  text-white font-semibold text-2xl absolute top-4 z-50"
             href={"/"}
           >
             <div>
